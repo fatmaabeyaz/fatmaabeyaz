@@ -1,4 +1,12 @@
 # 👋 Hello, I'm Fatma!
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fatmaabeyaz/fatmaabeyaz/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fatmaabeyaz/fatmaabeyaz/output/github-snake.svg">
+    <img alt="snake" src="https://raw.githubusercontent.com/fatmaabeyaz/fatmaabeyaz/output/github-snake.svg">
+  </picture>
+</p>
+
 ### 💻 Computer Engineer | Software Developer | AI
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:fatmabyaz18@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fatma-beyaz-37659a290/)
@@ -8,7 +16,7 @@
 
 ## 🚀 About Me
 🎓 Computer Engineering graduate from **Fırat University**  
-💻 I'm a software developer who enjoys building mobile, backend and data-driven applications    
+💻 I'm a software developer who enjoys building mobile, backend and data-driven applications  
 🧠 I'm also interested in **Artificial Intelligence**, Machine Learning and NLP, and I like adding intelligent features to the software I build  
 💼 **Open to work** as a **Software Engineer**, including roles that involve AI  
 📫 Reach me at: **[fatmabyaz18@gmail.com](mailto:fatmabyaz18@gmail.com)**
@@ -16,14 +24,13 @@
 ---
 
 ## 🎓 Education
-- **B.Sc. in Computer Engineering** – Fırat University, 
-  
+- **B.Sc. in Computer Engineering** – Fırat University
 
 ---
 
 ## 🔭 What I'm Up To
-- 🌱 Currently learning: [e.g. advanced Flutter architecture, backend development, machine learning]
-- 🛠️ Currently building: [JobTrack AI]
+- 🌱 Currently learning: Advanced Flutter architecture, backend development, machine learning
+- 🛠️ Currently building: **JobTrack AI**
 - 🎯 Goal: Developing reliable software that solves real-world problems
 - 🤝 Open to collaborating on: software projects, AI/NLP projects, open source
 
@@ -48,7 +55,6 @@
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-<!-- Sadece gerçekten kullandıklarını bırak -->
 
 ### Areas of Interest
 `Software Engineering` · `Mobile Development` · `Machine Learning` · `NLP` · `Data Analysis` · `Clean Code`
@@ -56,15 +62,11 @@
 ---
 
 ## 📊 My GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=fatmaabeyaz&show_icons=true&theme=radical&hide_border=true&count_private=true)
-![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fatmaabeyaz&layout=compact&theme=radical&hide_border=true)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=fatmaabeyaz&theme=radical&hide_border=true)
-
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KULLANICI_ADIN/KULLANICI_ADIN/output/snake-dark.svg">
-  <img alt="yılan animasyonu" src="https://raw.githubusercontent.com/KULLANICI_ADIN/KULLANICI_ADIN/output/snake.svg">
-</picture>
+<p align="center">
+  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=fatmaabeyaz&show_icons=true&theme=radical&hide_border=true&count_private=true">
+  <img alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fatmaabeyaz&layout=compact&theme=radical&hide_border=true">
+  <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=fatmaabeyaz&theme=radical&hide_border=true">
+</p>
 
 ---
 
