@@ -16,11 +16,8 @@
 
 ## 🚀 About Me
 🎓 Computer Engineering graduate from **Fırat University**  
-💻 I'm a software developer who enjoys building mobile, backend and data-driven applications  
+💻 I'm a software developer who enjoys building mobile, data-driven applications  
 🧠 I'm also interested in **Artificial Intelligence**, Machine Learning and NLP, and I like adding intelligent features to the software I build  
-💼 **Open to work** as a **Software Engineer**, including roles that involve AI  
-📫 Reach me at: **[fatmabyaz18@gmail.com](mailto:fatmabyaz18@gmail.com)**
-
 ---
 
 ## 🎓 Education
@@ -29,7 +26,7 @@
 ---
 
 ## 🔭 What I'm Up To
-- 🌱 Currently learning: Advanced Flutter architecture, backend development, machine learning
+- 🌱 Currently learning: Advanced Sowftware architecture, backend development, machine learning
 - 🛠️ Currently building: **JobTrack AI**
 - 🎯 Goal: Developing reliable software that solves real-world problems
 - 🤝 Open to collaborating on: software projects, AI/NLP projects, open source
