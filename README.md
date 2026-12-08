@@ -3,7 +3,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fatmaabeyaz/fatmaabeyaz/output/github-snake-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fatmaabeyaz/fatmaabeyaz/output/github-snake.svg">
-    <img alt="snake" src="https://raw.githubusercontent.com/fatmaabeyaz/fatmaabeyaz/output/github-snake.svg">
+    
   </picture>
 </p>
 
@@ -57,7 +57,7 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
 ### Areas of Interest
-`Software Engineering` · `Mobile Development` · `Machine Learning` · `NLP` · `Data Analysis` · `Clean Code`
+`Software Engineering` · · `Machine Learning` · `NLP` · `Data Analysis` · `Clean Code`
 
 ---
 
