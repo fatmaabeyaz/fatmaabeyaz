@@ -60,6 +60,12 @@
 ![Most Used Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=fatmaabeyaz&layout=compact&theme=radical&hide_border=true)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=fatmaabeyaz&theme=radical&hide_border=true)
 
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KULLANICI_ADIN/KULLANICI_ADIN/output/snake-dark.svg">
+  <img alt="yılan animasyonu" src="https://raw.githubusercontent.com/KULLANICI_ADIN/KULLANICI_ADIN/output/snake.svg">
+</picture>
+
 ---
 
 ## 🎯 Featured Projects
