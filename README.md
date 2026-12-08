@@ -56,8 +56,6 @@
 
 ## 📊 My GitHub Stats
 <p align="center">
-  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=fatmaabeyaz&show_icons=true&theme=radical&hide_border=true&count_private=true">
-  <img alt="Most Used Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fatmaabeyaz&layout=compact&theme=radical&hide_border=true">
   <img alt="GitHub Streak" src="https://streak-stats.demolab.com/?user=fatmaabeyaz&theme=radical&hide_border=true">
 </p>
 
